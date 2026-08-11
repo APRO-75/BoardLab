@@ -1,6 +1,6 @@
 <h1 align="center">
   <br />
-  Collaborative Classroom Board
+  Board_LAB
   <br />
 </h1>
 
