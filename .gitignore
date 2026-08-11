@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.tsbuildinfo
+
+# Cloudflare & Worker dev artifacts
+.wrangler/
+dev.vars
+
+# Logs
+*.log
+npm-install.stdout.log
+npm-install.stderr.log
+
+# Caches and temporary files
+.npm-cache/
+coverage/
+
+# OS metadata
+.DS_Store
+Thumbs.db
